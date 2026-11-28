@@ -40,6 +40,8 @@ Roth can:
 to see the actual preference inputs, import commands, and a matrix of both sides'
 rankings with the resulting matches. [HTML source](docs/index.html).
 
+Planning a study with Roth? Read the [workflow guide](docs/agent.md) before drafting the plan. It is available before installation.
+
 ## Install and try the example
 
 Requires Python 3.11+.
